@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "q2pc: reference implementation of complete fairness in secure two-party computation from quantum one-wayness"
+authors:
+  - family-names: Basu
+    given-names: Hridam
+repository-code: "https://github.com/hridambasu/q2pc"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Complete Fairness in Secure Two-Party Computation from Quantum One-Wayness"
+  authors:
+    - family-names: Maitra
+      given-names: Arpita
+    - family-names: Paul
+      given-names: Goutam
+    - family-names: Pal
+      given-names: Asim K.
+    - family-names: Samanta
+      given-names: Asmita
+    - family-names: Basu
+      given-names: Hridam
